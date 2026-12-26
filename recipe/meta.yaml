@@ -3,7 +3,7 @@
 
 package:
   name: r-fateid
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 9536bfd13051bb1fed0865a2cfca727fe77f1d95a1ae51a866b3d6892156fb69
 
 build:
-  number: 4
+  number: 5
   noarch: generic
   rpaths:
     - lib/R/lib/
